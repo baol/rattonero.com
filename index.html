@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rattonero</title>
+<meta name="description" content="Games by Rattonero.">
+<meta name="theme-color" content="#14121C">
+<link rel="icon" type="image/png" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<style>
+  :root { --tv: #0E0D14; --surface: #1F1C2A; --line: #3A3550; --ink: #F4F1EA; --ink-soft: #C9C3D6; --ink-dim: #A9A3B8;
+          --round: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; min-height: 100vh;
+         background: radial-gradient(50rem 36rem at 50% -10%, rgba(94,211,243,.14), transparent 60%), var(--tv); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 64px 24px 48px; }
+  .logo { width: 160px; height: 160px; border-radius: 50%; display: block; margin: 0 auto 18px; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+  h1 { font: 900 48px/1 var(--round); text-align: center; margin: 0 0 6px; }
+  .sub { text-align: center; color: var(--ink-dim); margin: 0 0 48px; }
+  h2 { font: 800 14px var(--round); letter-spacing: 1.2px; text-transform: uppercase; color: var(--ink-dim); margin: 0 0 14px; }
+  .game { display: flex; gap: 20px; align-items: center; padding: 20px; border-radius: 18px; background: var(--surface);
+          border: 1px solid var(--line); color: inherit; text-decoration: none; transition: transform .15s ease, border-color .15s ease; }
+  .game:hover { transform: translateY(-2px); border-color: #FF6B4A; }
+  .game img { width: 88px; height: 88px; flex: none; }
+  .game h3 { font: 900 28px/1.1 var(--round); margin: 0 0 4px;
+             background: linear-gradient(90deg, #FF9F5A, #FF6B4A 45%, #FF6FB5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .game p { margin: 0; color: var(--ink-soft); }
+  .game small { color: var(--ink-dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="/img/rattonero-256.png" alt="Rattonero, a black rat">
+  <h1>Rattonero</h1>
+  <p class="sub">Small games for friends and family.</p>
+  <h2>Games</h2>
+  <a class="game" href="/games/guess-the-song/">
+    <img src="/games/guess-the-song/img/icon-512.png" alt="">
+    <div>
+      <h3>Guess the song</h3>
+      <p>A music quiz for your living room: one Mac, the TV, paper and pens.</p>
+      <small>Mac · Apple Music</small>
+    </div>
+  </a>
+</div>
+</body>
+</html>
