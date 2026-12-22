@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guess the song: a music quiz for your living room</title>
-<meta name="description" content="A music quiz for a living room. One Mac hosts, the TV is the game screen, the players write on paper. Songs from your Apple Music playlists.">
+<meta name="description" content="A music quiz for a living room. One Mac hosts, the TV is the game screen, the players write on paper. Songs from Apple Music.">
 <meta property="og:title" content="Guess the song">
 <meta property="og:description" content="A music quiz for your living room: one Mac, the TV, paper and pens.">
 <meta property="og:image" content="https://rattonero.com/games/guess-the-song/img/11-tv-write-song.jpg">
@@ -95,6 +95,13 @@
   code { font: 13px ui-monospace, "SF Mono", Menlo, monospace; color: var(--ink-dim); word-break: break-all; }
   .sum { margin-top: 18px; color: var(--ink-dim); font-size: 14px; }
 
+  .report {
+    display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none;
+    font: 800 17px var(--round); transition: border-color .15s ease;
+  }
+  .report:hover { border-color: var(--coral); }
+
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; margin-top: 24px; color: var(--ink-dim); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   footer a { color: var(--ink-soft); }
 
@@ -119,11 +126,11 @@
       <img class="icon" src="img/icon-512.png" alt="The Guess the song icon, a mirror ball">
       <h1>Guess the song</h1>
       <p class="lede">A music quiz for your living room. <strong>One Mac hosts, the TV is the game screen, and everyone plays with paper and pens.</strong> No phones, no apps for the guests, no logins.</p>
-      <a class="download" href="https://github.com/baol/rattonero.com/releases/download/guess-the-song-v0.1.0/Guess-the-Song-0.1.0-mac.dmg">
+      <a class="download" href="https://github.com/baol/rattonero.com/releases/download/guess-the-song-v0.1.1/Guess-the-Song-0.1.1-mac.dmg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
         Download for Mac
       </a>
-      <p class="meta">Version 0.1.0 · 5 MB · macOS 14 or later · Apple silicon and Intel</p>
+      <p class="meta">Version 0.1.1 · 5 MB · macOS 14 or later · Apple silicon and Intel · needs an Apple Music subscription</p>
     </div>
     <img class="shot" src="img/11-tv-write-song.jpg" alt="The TV during a song: a big number 2, Write the title and the artist, and a timer" width="1600" height="900">
   </div>
@@ -131,7 +138,7 @@
   <section>
     <p class="kicker">How a game goes</p>
     <h2>Three kinds of moment</h2>
-    <p class="intro">The songs come from your own Apple Music playlists. Pick how many (20 is a good evening), how long each clip plays, and name up to nine teams.</p>
+    <p class="intro">The songs come from Apple Music: ready-made playlists of famous songs from the 60s to today, your own, or any you search for. Pick how many (20 is a good evening), how long each clip plays, and name up to nine teams.</p>
     <div class="cards">
       <div class="card coral">
         <span class="tag">Write songs</span>
@@ -166,7 +173,7 @@
     <div class="needs">
       <ul>
         <li style="--c: var(--coral)"><strong>A Mac</strong> with macOS 14 Sonoma or later.</li>
-        <li style="--c: var(--pink)"><strong>An Apple Music subscription</strong>, with a few playlists in your library. The app plays them itself; it only reads your library.</li>
+        <li style="--c: var(--pink)"><strong>A paid Apple Music subscription</strong> and the internet. A free account cannot play the songs. The app plays them itself and changes nothing in your library.</li>
         <li style="--c: var(--cyan)"><strong>A TV or a second screen</strong>, by cable or AirPlay. With no second screen, the game runs in one window.</li>
         <li style="--c: var(--sun)"><strong>A printer</strong> for the answer sheets, one per team. Colour is nicest; black and white works.</li>
         <li style="--c: var(--green)"><strong>Optional: a Bluetooth keyboard</strong> in the middle of the room, for the Stop! race. Tell everyone to touch only the spacebar.</li>
@@ -181,10 +188,17 @@
     <ol>
       <li><strong>Download</strong> the disk image and open it.</li>
       <li><strong>Drag</strong> Guess the Song into the Applications folder.</li>
-      <li><strong>Open it</strong> and allow access to Apple Music when it asks. Without access it plays made-up demo songs, so you can try it out.</li>
+      <li><strong>Open it</strong>, press <em>Log in to your Apple Music account</em> and allow access. No subscription? The demo shows how a game runs, with made-up songs nobody can guess.</li>
       <li><strong>Print</strong> the answer sheets, plug in the TV and press Start.</li>
     </ol>
-    <p class="sum">The app is signed and notarized by Apple. SHA-256 of the disk image:<br><code>cae87d6c124b67f7209620778715d2a7c41eba23dc4fc7699f0726f4ef10eaca</code></p>
+    <p class="sum">The app is signed and notarized by Apple. SHA-256 of the disk image:<br><code>21c3f10310a1ae7cbed10477b50e682617109f2424bcc48dcefac0fc88c33a86</code></p>
+  </section>
+
+  <section>
+    <p class="kicker">Something wrong?</p>
+    <h2>Tell me about it</h2>
+    <p class="intro">Say what happened and what you expected. It opens a public form on GitHub, where you need a free account.</p>
+    <a class="report" href="https://github.com/baol/rattonero.com/issues/new?title=Guess%20the%20Song%3A%20&body=%2A%2AWhat%20happened%3F%2A%2A%0A%0A%0A%2A%2AWhat%20did%20you%20expect%3F%2A%2A%0A%0A%0A%2A%2AHow%20can%20it%20be%20made%20to%20happen%20again%3F%2A%2A%0A%0A%0A---%0AVersion%20of%20the%20game%20%28Guess%20the%20Song%20%E2%80%BA%20About%29%3A%0AVersion%20of%20macOS%3A%0A" target="_blank" rel="noopener">Report a bug</a>
   </section>
 
   <footer>
